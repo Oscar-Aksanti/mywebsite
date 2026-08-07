@@ -25,7 +25,7 @@ Aucune base de données — tout le contenu vit dans quelques fichiers texte :
 
 ## Formulaire de contact
 
-Envoie les emails via [Resend](https://resend.com). Configure `RESEND_API_KEY` (voir `.env.local.example`) en local et dans les variables d'environnement Vercel.
+Aucun service tiers : le bouton "Envoyer" ouvre l'application email du visiteur avec un brouillon pré-rempli (`mailto:`) adressé à `oscaraksanti@gmail.com`. L'envoi se fait depuis la boîte du visiteur — rien ne transite par un serveur.
 
 ## Déploiement
 

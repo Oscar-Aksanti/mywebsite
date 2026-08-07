@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Oscar Aksanti — Data & AI Engineer & Trainer",
-    "description": "Oscar Aksanti, software engineer and Data & AI trainer. Free courses on YouTube, personalized coaching and certified programs to become a Data Analyst. Founder of DataLendo.",
+    "title": "Oscar Aksanti — Data Analyst & Data/AI Trainer",
+    "description": "Oscar Aksanti, Data Analyst and software engineer, has trained 20,000+ data professionals across French-speaking Africa. Free courses, personalized coaching, and certified programs.",
     "ogAlt": "Oscar Aksanti — Software engineer and Data & AI trainer"
   },
   "nav": {
@@ -142,9 +142,7 @@
       "message": "Message",
       "messagePlaceholder": "Describe your project or question...",
       "submit": "Send message",
-      "sending": "Sending...",
-      "success": "Message sent — I reply within 48h.",
-      "error": "Something went wrong. Try again or email me directly."
+      "success": "Your mail app is opening with the message pre-filled — just hit send."
     },
     "directTitle": "Or directly",
     "links": {

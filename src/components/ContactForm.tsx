@@ -2,46 +2,31 @@
 
 import { useState, type FormEvent } from "react";
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
+import { links } from "@/lib/data/links";
 
-type Status = "idle" | "sending" | "success" | "error";
+type Status = "idle" | "sent";
 
 export function ContactForm() {
   const { t } = useLanguage();
   const [status, setStatus] = useState<Status>("idle");
 
-  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  // No backend involved: this opens the visitor's own mail app with the
+  // message pre-filled — they hit send from their own inbox.
+  function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const form = e.currentTarget;
-    const data = new FormData(form);
+    const data = new FormData(e.currentTarget);
+    const name = String(data.get("name") ?? "").trim();
+    const email = String(data.get("email") ?? "").trim();
+    const message = String(data.get("message") ?? "").trim();
 
-    setStatus("sending");
-    try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: data.get("name"),
-          email: data.get("email"),
-          message: data.get("message"),
-          company: data.get("company"),
-        }),
-      });
-      if (!res.ok) throw new Error("request_failed");
-      setStatus("success");
-      form.reset();
-    } catch {
-      setStatus("error");
-    }
+    const subject = encodeURIComponent(`Nouveau message de ${name} — site web`);
+    const body = encodeURIComponent(`${message}\n\n—\n${name}\n${email}`);
+    window.location.href = `mailto:${links.email}?subject=${subject}&body=${body}`;
+    setStatus("sent");
   }
 
   return (
     <form onSubmit={handleSubmit} className="flex flex-col gap-5">
-      {/* Honeypot — hidden from real visitors via CSS, not display:none (bots skip that). */}
-      <div className="absolute -left-[9999px]" aria-hidden="true">
-        <label htmlFor="company">Company</label>
-        <input id="company" name="company" type="text" tabIndex={-1} autoComplete="off" />
-      </div>
-
       <div>
         <label htmlFor="name" className="mb-1.5 block text-sm font-medium text-encre">
           {t("contact.form.name")}
@@ -91,18 +76,14 @@ export function ContactForm() {
 
       <button
         type="submit"
-        disabled={status === "sending"}
-        className="focus-ring inline-flex items-center justify-center rounded-full bg-encre px-7 py-3.5 text-sm font-medium text-papier transition-colors hover:bg-terracotta disabled:opacity-60"
+        className="focus-ring inline-flex items-center justify-center rounded-full bg-encre px-7 py-3.5 text-sm font-medium text-papier transition-colors hover:bg-terracottaDeep"
       >
-        {status === "sending" ? t("contact.form.sending") : t("contact.form.submit")}
+        {t("contact.form.submit")}
       </button>
 
       <div role="status" aria-live="polite">
-        {status === "success" && (
-          <p className="text-sm text-terracotta">{t("contact.form.success")}</p>
-        )}
-        {status === "error" && (
-          <p className="text-sm text-red-600">{t("contact.form.error")}</p>
+        {status === "sent" && (
+          <p className="text-sm text-terracottaDeep">{t("contact.form.success")}</p>
         )}
       </div>
     </form>

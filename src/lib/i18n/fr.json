@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Oscar Aksanti — Ingénieur & Formateur Data & IA",
-    "description": "Oscar Aksanti, ingénieur informatique et formateur Data & IA. Formations gratuites sur YouTube, accompagnement personnalisé et parcours certifiants pour devenir Data Analyst. Fondateur de DataLendo.",
+    "title": "Oscar Aksanti — Data Analyst & Formateur Data/IA",
+    "description": "Oscar Aksanti, Data Analyst et ingénieur informatique, a formé plus de 20 000 professionnels de la data en Afrique francophone. Formations gratuites, coaching personnalisé et parcours certifiants.",
     "ogAlt": "Oscar Aksanti — Ingénieur informatique et formateur Data & IA"
   },
   "nav": {
@@ -142,9 +142,7 @@
       "message": "Message",
       "messagePlaceholder": "Décris ton projet ou ta question...",
       "submit": "Envoyer le message",
-      "sending": "Envoi en cours...",
-      "success": "Message envoyé — je réponds sous 48h.",
-      "error": "Une erreur est survenue. Réessaie ou écris-moi directement par email."
+      "success": "Ta messagerie s'ouvre avec le message pré-rempli — il ne te reste plus qu'à cliquer sur envoyer."
     },
     "directTitle": "Ou en direct",
     "links": {
