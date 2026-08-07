@@ -14,4 +14,6 @@ export const testimonials: Testimonial[] = [
   { id: "temoignage-2", image: "/images/testimonials/temoignage-2.jpeg", width: 534, height: 1080 },
   { id: "temoignage-3", image: "/images/testimonials/temoignage-3.jpeg", width: 498, height: 1080 },
   { id: "temoignage-4", image: "/images/testimonials/temoignage-4.jpeg", width: 498, height: 1080 },
+  { id: "temoignage-5", image: "/images/testimonials/temoignage-5.jpeg", width: 498, height: 1080 },
+  { id: "temoignage-6", image: "/images/testimonials/temoignage-6.jpg", width: 1290, height: 2650 },
 ];
