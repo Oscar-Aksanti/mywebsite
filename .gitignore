@@ -31,6 +31,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# raw/original source photos (kept locally, not needed for the deployed site)
+/originals-images
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

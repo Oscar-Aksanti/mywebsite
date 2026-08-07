@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "title": "Oscar Aksanti — Ingénieur & Formateur Data & IA",
+    "description": "Oscar Aksanti, ingénieur informatique et formateur Data & IA. Formations gratuites sur YouTube, accompagnement personnalisé et parcours certifiants pour devenir Data Analyst. Fondateur de DataLendo.",
+    "ogAlt": "Oscar Aksanti — Ingénieur informatique et formateur Data & IA"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "formations": "Formations gratuites",
+    "offres": "Offres",
+    "portfolio": "Portfolio",
+    "contact": "Contact",
+    "cta": "Voir les offres",
+    "skipToContent": "Aller au contenu"
+  },
+  "hero": {
+    "eyebrow": "Ingénieur informatique · Formateur Data & IA",
+    "taglineLine1": "J'ai appris la data en galérant.",
+    "taglineLine2": "Aujourd'hui, je forme des milliers de jeunes africains à ne pas avoir à galérer comme moi.",
+    "subtitle": "Ingénieur en Génie Informatique, formateur Data & IA. Je transforme des données brutes en compétences concrètes — pour apprendre, décider, et être payé pour ça.",
+    "ctaPrimary": "Voir mes formations gratuites",
+    "ctaSecondary": "Travailler avec moi",
+    "photoAlt": "Portrait d'Oscar Aksanti"
+  },
+  "stats": {
+    "youtube": "abonnés YouTube",
+    "linkedin": "abonnés LinkedIn",
+    "community": "membres de la communauté",
+    "certified": "personnes certifiées"
+  },
+  "about": {
+    "kicker": "À propos",
+    "title": "De Bukavu à DataLendo",
+    "paragraphs": [
+      "Je suis né à Bukavu, en République Démocratique du Congo. Ingénieur en Génie Informatique (ISPT-Bukavu, 2019), je voulais devenir développeur fullstack. La vie en a décidé autrement — mais dans la bonne direction.",
+      "Ce qu'on me demandait, ce n'était pas du code : c'était de comprendre des données. Un tableau Excel, une analyse Stata pour un médecin, une visualisation Power BI pour une entreprise. J'ai appris en répondant à ces demandes, une par une. Puis un groupe de 20 personnes m'a payé pour une formation Excel — et j'ai gagné en une session plus que mon salaire mensuel. Ce jour-là, j'ai su ce que je voulais construire.",
+      "Je forme depuis en français — Excel, SQL, Power BI, Python, R, et aujourd'hui l'IA appliquée à l'analyse de données. Je construis aujourd'hui DataLendo, ma plateforme pour aller plus loin que la formation seule."
+    ],
+    "mission": "Ma mission : former 1 million de jeunes africains à la data et l'intelligence artificielle d'ici 2040.",
+    "credentialsLabel": "Formation",
+    "credentials": "Ingénieur en Génie Informatique — ISPT-Bukavu, 2019"
+  },
+  "testimonials": {
+    "kicker": "Preuve sociale",
+    "title": "Ce que disent mes apprenants",
+    "subtitle": "Extraits réels des groupes de formation.",
+    "altPrefix": "Capture d'écran d'un témoignage d'apprenant"
+  },
+  "formations": {
+    "kicker": "100% gratuit",
+    "title": "Formations complètes, gratuites sur YouTube",
+    "subtitle": "Plus de 80 heures de formation en français, disponibles gratuitement sur ma chaîne. Inscris-toi pour rester informé des nouvelles sessions et rejoindre le groupe d'entraide.",
+    "signupTitle": "Accède à toutes mes formations",
+    "signupSubtitle": "Inscription gratuite — reçois les mises à jour et l'accès au groupe d'entraide.",
+    "signupCta": "S'inscrire gratuitement",
+    "watchCta": "Regarder sur YouTube",
+    "channelCta": "Voir toute la chaîne YouTube",
+    "freeBadge": "Gratuit + Certificat",
+    "durationUnit": "h",
+    "items": {
+      "excel": { "title": "Excel pour l'Analyse des Données — Cours Complet" },
+      "sql": { "title": "Maîtrise SQL en 10 Heures — De Zéro à Pro" },
+      "power-bi": { "title": "Power BI Masterclass — Débutant à Expert" },
+      "python": { "title": "Python pour la Data — De Zéro à Expert" },
+      "claude": { "title": "Claude pour l'Analyse de Données — Formation Complète" },
+      "statistiques": { "title": "Statistiques — Formation Complète pour l'Analyse de Données" },
+      "tableau": { "title": "Tableau pour la Data Visualization — Cours Complet" },
+      "r": { "title": "Apprendre R de A à Z" }
+    }
+  },
+  "offres": {
+    "kicker": "Passer à l'étape supérieure",
+    "title": "Deviens Data Analyst — ton choix, ton niveau",
+    "subtitle": "Trois façons d'aller plus loin que les formations gratuites, selon ton niveau et ton ambition. Paiement unique, accès immédiat.",
+    "popularBadge": "Le plus choisi",
+    "ctaLabel": "Je choisis cette offre",
+    "oneTime": "Paiement unique",
+    "idealIfLabel": "Idéal si :",
+    "includedLabel": "Inclus",
+    "items": {
+      "certification": {
+        "name": "Certification / Module",
+        "idealIf": "Tu veux découvrir la data sérieusement et avancer sans stress.",
+        "included": [
+          "Accès au module de ton choix",
+          "Projets pratiques inclus",
+          "Accès au groupe privé",
+          "Réponses en direct",
+          "Certificat du module"
+        ]
+      },
+      "accompagnement": {
+        "name": "Accompagnement personnalisé",
+        "idealIf": "Tu veux comprendre vite, progresser efficacement et ne plus être bloqué.",
+        "included": [
+          "Tout ce qui est dans l'offre Certification",
+          "Jusqu'à 10 séances individuelles (1-à-1)",
+          "Suivi personnalisé & corrections de projets",
+          "Certificat du module"
+        ]
+      },
+      "parcours": {
+        "name": "Parcours Data Analyst complet",
+        "idealIf": "Tu veux sortir prêt à postuler ou facturer tes compétences.",
+        "included": [
+          "Tous les modules (SQL, Python, Excel, Power BI)",
+          "15+ projets pratiques",
+          "IA, Git/GitHub, LinkedIn",
+          "Freelance & Portfolio",
+          "Accompagnement jusqu'à la première opportunité",
+          "Certification finale"
+        ]
+      }
+    }
+  },
+  "portfolio": {
+    "kicker": "Réalisations",
+    "title": "Portfolio & GitHub",
+    "subtitle": "Mes projets, mon code, et la façon dont je résous des problèmes de données.",
+    "portfolioCta": "Voir mon portfolio",
+    "githubCta": "Voir mon GitHub"
+  },
+  "freelance": {
+    "kicker": "Disponibilité",
+    "title": "Disponible en freelance",
+    "text": "Je suis disponible pour des missions freelance en analyse de données, dashboards Power BI/Tableau, automatisation Python, et formation d'équipes.",
+    "cta": "Discutons de ton projet"
+  },
+  "contact": {
+    "kicker": "Contact",
+    "title": "Parlons de ton projet",
+    "subtitle": "Une question, un projet, une envie de collaborer ? Écris-moi.",
+    "form": {
+      "name": "Nom",
+      "namePlaceholder": "Ton nom",
+      "email": "Email",
+      "emailPlaceholder": "ton@email.com",
+      "message": "Message",
+      "messagePlaceholder": "Décris ton projet ou ta question...",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours...",
+      "success": "Message envoyé — je réponds sous 48h.",
+      "error": "Une erreur est survenue. Réessaie ou écris-moi directement par email."
+    },
+    "directTitle": "Ou en direct",
+    "links": {
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "linkedin": "LinkedIn",
+      "youtube": "YouTube",
+      "telegram": "Telegram"
+    }
+  },
+  "footer": {
+    "tagline": "Formateur Data & IA — je transforme la confusion des données en clarté.",
+    "navTitle": "Navigation",
+    "socialTitle": "Suivre",
+    "rights": "© 2026 Oscar Aksanti"
+  }
+}

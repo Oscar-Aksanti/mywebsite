@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Site personnel — Oscar Aksanti / DataLendo
 
-## Getting Started
+Next.js 14 (App Router) + Tailwind CSS + Framer Motion.
 
-First, run the development server:
+## Développement
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvre [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Où éditer le contenu
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Aucune base de données — tout le contenu vit dans quelques fichiers texte :
 
-## Learn More
+- **Textes (FR/EN)** : `src/lib/i18n/fr.json` et `src/lib/i18n/en.json` — un objet par section (hero, about, formations, offres, contact...). Modifie directement les valeurs.
+- **Liens externes** (YouTube, checkout, réseaux sociaux) : `src/lib/data/links.ts`
+- **Formations** (vidéos, durées, miniatures) : `src/lib/data/formations.ts` — ajoute un objet pour ajouter une formation, ajoute la traduction du titre correspondante dans `fr.json`/`en.json` sous `formations.items.<id>.title`.
+- **Offres payantes** (prix, lien de paiement) : `src/lib/data/offres.ts`
+- **Témoignages** (captures d'écran) : `src/lib/data/testimonials.ts` + images dans `public/images/testimonials/`
+- **Compteurs animés** : `src/lib/data/stats.ts`
+- **Images** : `public/images/` — remplace un fichier en gardant le même nom pour le mettre à jour partout.
 
-To learn more about Next.js, take a look at the following resources:
+## Formulaire de contact
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Envoie les emails via [Resend](https://resend.com). Configure `RESEND_API_KEY` (voir `.env.local.example`) en local et dans les variables d'environnement Vercel.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Déploiement
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Voir les instructions fournies séparément pour connecter le repo à Vercel et le domaine Hostinger.

@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "title": "Oscar Aksanti — Data & AI Engineer & Trainer",
+    "description": "Oscar Aksanti, software engineer and Data & AI trainer. Free courses on YouTube, personalized coaching and certified programs to become a Data Analyst. Founder of DataLendo.",
+    "ogAlt": "Oscar Aksanti — Software engineer and Data & AI trainer"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "formations": "Free courses",
+    "offres": "Offers",
+    "portfolio": "Portfolio",
+    "contact": "Contact",
+    "cta": "See the offers",
+    "skipToContent": "Skip to content"
+  },
+  "hero": {
+    "eyebrow": "Software Engineer · Data & AI Trainer",
+    "taglineLine1": "I learned data the hard way.",
+    "taglineLine2": "Today, I train thousands of young Africans so they don't have to.",
+    "subtitle": "Computer engineer, Data & AI trainer. I turn raw data into concrete skills — to learn, decide, and get paid for it.",
+    "ctaPrimary": "See my free courses",
+    "ctaSecondary": "Work with me",
+    "photoAlt": "Portrait of Oscar Aksanti"
+  },
+  "stats": {
+    "youtube": "YouTube subscribers",
+    "linkedin": "LinkedIn followers",
+    "community": "community members",
+    "certified": "certified graduates"
+  },
+  "about": {
+    "kicker": "About",
+    "title": "From Bukavu to DataLendo",
+    "paragraphs": [
+      "I was born in Bukavu, in the Democratic Republic of Congo. A Computer Engineering graduate (ISPT-Bukavu, 2019), I wanted to become a fullstack developer. Life decided otherwise — but in the right direction.",
+      "What people asked me for wasn't code — it was help understanding data. An Excel spreadsheet, a Stata analysis for a doctor, a Power BI visualization for a company. I learned by answering these requests, one by one. Then a group of 20 people paid me to run an Excel training — and I earned more in one session than my monthly salary. That day, I knew what I wanted to build.",
+      "I've been training in French ever since — Excel, SQL, Power BI, Python, R, and now AI applied to data analysis. Today I'm building DataLendo, my platform to go further than training alone."
+    ],
+    "mission": "My mission: train 1 million young Africans in data and artificial intelligence by 2040.",
+    "credentialsLabel": "Education",
+    "credentials": "Computer Engineering degree — ISPT-Bukavu, 2019"
+  },
+  "testimonials": {
+    "kicker": "Social proof",
+    "title": "What my learners say",
+    "subtitle": "Real excerpts from the training groups.",
+    "altPrefix": "Screenshot of a learner testimonial"
+  },
+  "formations": {
+    "kicker": "100% free",
+    "title": "Full courses, free on YouTube",
+    "subtitle": "Over 80 hours of training in French, available for free on my channel. Sign up to get updates on new sessions and access to the peer support group.",
+    "signupTitle": "Access all my courses",
+    "signupSubtitle": "Free sign-up — get updates and access to the peer support group.",
+    "signupCta": "Sign up for free",
+    "watchCta": "Watch on YouTube",
+    "channelCta": "See the full YouTube channel",
+    "freeBadge": "Free + Certificate",
+    "durationUnit": "h",
+    "items": {
+      "excel": { "title": "Excel for Data Analysis — Full Course" },
+      "sql": { "title": "SQL Mastery in 10 Hours — Zero to Pro" },
+      "power-bi": { "title": "Power BI Masterclass — Beginner to Expert" },
+      "python": { "title": "Python for Data — Zero to Expert" },
+      "claude": { "title": "Claude for Data Analysis — Full Course" },
+      "statistiques": { "title": "Statistics — Full Course for Data Analysis" },
+      "tableau": { "title": "Tableau for Data Visualization — Full Course" },
+      "r": { "title": "Learn R from A to Z" }
+    }
+  },
+  "offres": {
+    "kicker": "Level up",
+    "title": "Become a Data Analyst — your path, your pace",
+    "subtitle": "Three ways to go further than the free courses, depending on your level and ambition. One-time payment, immediate access.",
+    "popularBadge": "Most chosen",
+    "ctaLabel": "I choose this offer",
+    "oneTime": "One-time payment",
+    "idealIfLabel": "Ideal if:",
+    "includedLabel": "Included",
+    "items": {
+      "certification": {
+        "name": "Certification / Module",
+        "idealIf": "You want to seriously discover data and progress without stress.",
+        "included": [
+          "Access to the module of your choice",
+          "Hands-on projects included",
+          "Access to the private group",
+          "Live Q&A",
+          "Module certificate"
+        ]
+      },
+      "accompagnement": {
+        "name": "Personalized coaching",
+        "idealIf": "You want to understand fast, progress efficiently and stop getting stuck.",
+        "included": [
+          "Everything in the Certification offer",
+          "Up to 10 one-on-one sessions",
+          "Personalized follow-up & project reviews",
+          "Module certificate"
+        ]
+      },
+      "parcours": {
+        "name": "Complete Data Analyst track",
+        "idealIf": "You want to graduate ready to apply for jobs or bill for your skills.",
+        "included": [
+          "All modules (SQL, Python, Excel, Power BI)",
+          "15+ hands-on projects",
+          "AI, Git/GitHub, LinkedIn",
+          "Freelance & portfolio",
+          "Coaching until your first opportunity",
+          "Final certification"
+        ]
+      }
+    }
+  },
+  "portfolio": {
+    "kicker": "Work",
+    "title": "Portfolio & GitHub",
+    "subtitle": "My projects, my code, and how I solve data problems.",
+    "portfolioCta": "See my portfolio",
+    "githubCta": "See my GitHub"
+  },
+  "freelance": {
+    "kicker": "Availability",
+    "title": "Available for freelance work",
+    "text": "I'm available for freelance work in data analysis, Power BI/Tableau dashboards, Python automation, and team training.",
+    "cta": "Let's talk about your project"
+  },
+  "contact": {
+    "kicker": "Contact",
+    "title": "Let's talk about your project",
+    "subtitle": "A question, a project, a wish to collaborate? Write to me.",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "message": "Message",
+      "messagePlaceholder": "Describe your project or question...",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "success": "Message sent — I reply within 48h.",
+      "error": "Something went wrong. Try again or email me directly."
+    },
+    "directTitle": "Or directly",
+    "links": {
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "linkedin": "LinkedIn",
+      "youtube": "YouTube",
+      "telegram": "Telegram"
+    }
+  },
+  "footer": {
+    "tagline": "Data & AI trainer — turning data confusion into clarity.",
+    "navTitle": "Navigation",
+    "socialTitle": "Follow",
+    "rights": "© 2026 Oscar Aksanti"
+  }
+}
