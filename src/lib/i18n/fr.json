@@ -15,10 +15,13 @@
     "skipToContent": "Aller au contenu"
   },
   "hero": {
-    "eyebrow": "Data Analyst · Ingénieur en Informatique",
-    "taglineLine1": "Je transforme vos données en décisions.",
-    "taglineLine2": "Je vous aide à monter en compétences et décrocher vos premières opportunités.",
-    "subtitle": "Formateur de plus de 20 000 professionnels de la data en Afrique francophone.",
+    "eyebrow": "Ingénieur informatique · Formateur Data & IA · Entrepreneur EdTech",
+    "taglines": [
+      "Je transforme vos données en décisions.",
+      "Je vous aide à monter en compétences et décrocher vos premières opportunités.",
+      "Je forme vos équipes pour qu'elles pilotent leurs données en autonomie."
+    ],
+    "subtitle": "La data au service de votre carrière, de vos missions et de votre entreprise.",
     "ctaPrimary": "Voir mes formations gratuites",
     "ctaSecondary": "Travailler avec moi",
     "photoAlt": "Portrait d'Oscar Aksanti"

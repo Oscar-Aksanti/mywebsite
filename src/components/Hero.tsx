@@ -5,10 +5,11 @@ import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import { Container } from "@/components/Container";
 import { DataRevealChart } from "@/components/DataRevealChart";
 import { AnimatedCounter } from "@/components/AnimatedCounter";
+import { RotatingTagline } from "@/components/RotatingTagline";
 import { stats } from "@/lib/data/stats";
 
 export function Hero() {
-  const { t } = useLanguage();
+  const { t, dict } = useLanguage();
 
   return (
     <section id="accueil" className="dot-grid relative border-b border-ligne pt-32 pb-20 sm:pt-40">
@@ -19,11 +20,10 @@ export function Hero() {
               {t("hero.eyebrow")}
             </p>
 
-            <h1 className="mt-5 font-display text-4xl font-semibold leading-[1.08] tracking-tight text-encre sm:text-5xl lg:text-[3.4rem]">
-              {t("hero.taglineLine1")}
-              <br />
-              <span className="text-ardoise">{t("hero.taglineLine2")}</span>
-            </h1>
+            <RotatingTagline
+              taglines={dict.hero.taglines}
+              className="mt-5 min-h-[120px] font-display text-4xl font-semibold leading-[1.08] tracking-tight text-encre sm:min-h-[160px] sm:text-5xl lg:min-h-[180px] lg:text-[3.4rem]"
+            />
 
             <p className="mt-6 max-w-xl text-balance text-lg leading-relaxed text-ardoise">
               {t("hero.subtitle")}

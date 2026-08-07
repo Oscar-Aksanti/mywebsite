@@ -15,10 +15,13 @@
     "skipToContent": "Skip to content"
   },
   "hero": {
-    "eyebrow": "Data Analyst · Software Engineer",
-    "taglineLine1": "I turn your data into decisions.",
-    "taglineLine2": "I help you build data skills and land your first opportunities.",
-    "subtitle": "Trainer of 20,000+ data professionals across French-speaking Africa.",
+    "eyebrow": "Software Engineer · Data & AI Trainer · EdTech Entrepreneur",
+    "taglines": [
+      "I turn your data into decisions.",
+      "I help you build data skills and land your first opportunities.",
+      "I train your teams to run their data independently."
+    ],
+    "subtitle": "Data at the service of your career, your missions, and your business.",
     "ctaPrimary": "See my free courses",
     "ctaSecondary": "Work with me",
     "photoAlt": "Portrait of Oscar Aksanti"
